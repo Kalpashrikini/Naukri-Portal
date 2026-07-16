@@ -1,0 +1,207 @@
+.navbar{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+    background:white;
+
+    box-shadow:0 2px 15px rgba(0,0,0,.08);
+
+}
+
+.navbar-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:80px;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#2563EB;
+
+}
+
+.logo span{
+
+    color:#0F172A;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:35px;
+
+    align-items:center;
+
+}
+
+.nav-links a{
+
+    font-weight:500;
+
+    transition:.3s;
+
+    color:#475569;
+
+}
+
+.nav-links a:hover{
+
+    color:#2563EB;
+
+}
+
+.nav-links .active{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+.navbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.login-btn{
+
+    background:white;
+
+    border:2px solid #2563EB;
+
+    color:#2563EB;
+
+    padding:10px 22px;
+
+    border-radius:8px;
+
+}
+
+.register-btn{
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:10px 22px;
+
+    border-radius:8px;
+
+}
+
+.logout-btn{
+
+    background:#ef4444;
+
+    color:white;
+
+    padding:10px 20px;
+
+    border-radius:8px;
+
+}
+
+.login-btn:hover,
+.register-btn:hover,
+.logout-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.user-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-size:15px;
+
+    color:#334155;
+
+}
+
+.user-box svg{
+
+    font-size:28px;
+
+    color:#2563EB;
+
+}
+
+.hamburger{
+
+    display:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+@media(max-width:992px){
+
+    .nav-links{
+
+        position:fixed;
+
+        top:80px;
+
+        left:-100%;
+
+        width:100%;
+
+        background:white;
+
+        flex-direction:column;
+
+        padding:30px;
+
+        transition:.3s;
+
+        box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    }
+
+    .nav-links.active{
+
+        left:0;
+
+    }
+
+    .navbar-right{
+
+        display:none;
+
+    }
+
+    .hamburger{
+
+        display:block;
+
+    }
+
+}

@@ -1,0 +1,24 @@
+.editjob-container {
+    padding: 40px;
+}
+
+.editjob-container form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 10px;
+}
+
+.editjob-container input,
+.editjob-container textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.editjob-container button {
+    padding: 10px;
+    background: orange;
+    color: white;
+    border: none;
+}

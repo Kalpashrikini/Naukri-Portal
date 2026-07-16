@@ -1,0 +1,16 @@
+.manage-container {
+    padding: 40px;
+}
+
+.job-card {
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.job-card button {
+    margin-right: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}

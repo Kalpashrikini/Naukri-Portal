@@ -1,0 +1,223 @@
+.applications-page{
+
+    min-height:100vh;
+
+    background:#F8FAFC;
+
+    padding:60px 20px;
+
+}
+
+.page-title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.page-title h1{
+
+    color:#0F172A;
+
+    margin-bottom:10px;
+
+}
+
+.page-title p{
+
+    color:#64748B;
+
+}
+
+.application-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:30px;
+
+}
+
+.application-card{
+
+    background:white;
+
+    border-radius:16px;
+
+    padding:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.application-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.card-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.card-header h2{
+
+    font-size:22px;
+
+    color:#0F172A;
+
+}
+
+.card-body{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.card-body p{
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+    color:#475569;
+
+}
+
+.status{
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+}
+
+.status.pending{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.status.accepted{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.status.rejected{
+
+    background:#FEE2E2;
+
+    color:#B91C1C;
+
+}
+
+.view-btn{
+
+    display:block;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:14px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+}
+
+.view-btn:hover{
+
+    background:#1D4ED8;
+
+}
+
+.empty{
+
+    text-align:center;
+
+    background:white;
+
+    padding:80px 20px;
+
+    border-radius:18px;
+
+}
+
+.empty h2{
+
+    margin-bottom:15px;
+
+}
+
+.empty p{
+
+    margin-bottom:30px;
+
+    color:#64748B;
+
+}
+
+.browse-btn{
+
+    display:inline-block;
+
+    padding:15px 30px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+}
+
+@media(max-width:768px){
+
+.card-header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+}

@@ -1,0 +1,21 @@
+# Frontend
+Naukri-portal-frontend/node_modules/
+Naukri-portal-frontend/dist/
+
+# Backend
+Naukri-Portal-backend/target/
+
+# IDE
+.vscode/
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store

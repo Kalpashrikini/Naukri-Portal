@@ -1,0 +1,71 @@
+.loader-page{
+
+    width:100%;
+
+    min-height:70vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#F8FAFC;
+
+}
+
+.loader-wrapper{
+
+    text-align:center;
+
+}
+
+.loader-circle{
+
+    width:70px;
+
+    height:70px;
+
+    border:8px solid #E2E8F0;
+
+    border-top:8px solid #2563EB;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+}
+
+.loader-wrapper h2{
+
+    color:#0F172A;
+
+    margin-bottom:10px;
+
+}
+
+.loader-wrapper p{
+
+    color:#64748B;
+
+}
+
+@keyframes spin{
+
+    0%{
+
+        transform:rotate(0deg);
+
+    }
+
+    100%{
+
+        transform:rotate(360deg);
+
+    }
+
+}

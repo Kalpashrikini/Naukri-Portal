@@ -1,0 +1,45 @@
+/* ===========================
+      COLOR SYSTEM
+=========================== */
+
+:root{
+
+    --primary:#2563EB;
+    --primary-dark:#1D4ED8;
+    --primary-light:#DBEAFE;
+
+    --secondary:#0F172A;
+
+    --success:#22C55E;
+    --danger:#EF4444;
+    --warning:#F59E0B;
+
+    --background:#F8FAFC;
+
+    --white:#FFFFFF;
+
+    --black:#000000;
+
+    --text:#1E293B;
+
+    --gray:#64748B;
+
+    --border:#E2E8F0;
+
+    --shadow-sm:0 2px 8px rgba(0,0,0,.08);
+
+    --shadow-md:0 8px 25px rgba(0,0,0,.10);
+
+    --shadow-lg:0 15px 35px rgba(0,0,0,.15);
+
+    --radius-sm:6px;
+
+    --radius-md:12px;
+
+    --radius-lg:18px;
+
+    --transition:.30s ease;
+
+    --navbar-height:80px;
+
+}

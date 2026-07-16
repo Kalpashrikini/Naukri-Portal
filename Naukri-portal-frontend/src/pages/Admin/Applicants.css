@@ -1,0 +1,61 @@
+.applicants-container{
+
+    padding:40px;
+}
+
+.applicants-container h2{
+
+    margin-bottom:25px;
+}
+
+.applicants-table{
+
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+.applicants-table th,
+.applicants-table td{
+
+    border:1px solid #ddd;
+    padding:14px;
+    text-align:left;
+}
+
+.applicants-table th{
+
+    background:#0d6efd;
+    color:white;
+}
+
+.accept-btn{
+
+    background:#198754;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    margin-right:8px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.reject-btn{
+
+    background:#dc3545;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.accept-btn:hover{
+
+    opacity:.9;
+}
+
+.reject-btn:hover{
+
+    opacity:.9;
+} 

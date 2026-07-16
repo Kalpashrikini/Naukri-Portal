@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import "./reset.css";
+@import "./variables.css";
+@import "./animation.css";
+
+/* ===========================
+        GLOBAL
+=========================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:var(--background);
+
+    color:var(--text);
+
+    line-height:1.6;
+
+}
+
+/* ===========================
+      CONTAINER
+=========================== */
+
+.container{
+
+    width:90%;
+
+    max-width:1320px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+       SECTION
+=========================== */
+
+.section{
+
+    padding:80px 0;
+
+}
+
+/* ===========================
+      HEADINGS
+=========================== */
+
+.section-title{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.section-subtitle{
+
+    text-align:center;
+
+    color:var(--gray);
+
+    margin-bottom:60px;
+
+}
+
+/* ===========================
+      BUTTONS
+=========================== */
+
+.btn{
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    transition:var(--transition);
+
+    font-size:16px;
+
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.btn-primary:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-3px);
+
+}
+
+.btn-outline{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+    background:white;
+
+}
+
+.btn-outline:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* ===========================
+        CARD
+=========================== */
+
+.card{
+
+    background:white;
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-md);
+
+    padding:25px;
+
+}
+
+/* ===========================
+        INPUT
+=========================== */
+
+.input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    font-size:16px;
+
+}
+
+.input:focus{
+
+    border-color:var(--primary);
+
+}
+
+/* ===========================
+      GRID
+=========================== */
+
+.grid{
+
+    display:grid;
+
+    gap:25px;
+
+}
+
+/* ===========================
+    RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .section-title{
+
+        font-size:34px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+    .section{
+
+        padding:60px 0;
+
+    }
+
+    .section-title{
+
+        font-size:28px;
+
+    }
+
+}

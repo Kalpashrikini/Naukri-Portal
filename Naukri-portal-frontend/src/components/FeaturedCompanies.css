@@ -1,0 +1,115 @@
+.featured-companies{
+
+    padding:80px 0;
+
+    background:#F8FAFC;
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    font-size:38px;
+
+    color:#0F172A;
+
+    margin-bottom:10px;
+
+}
+
+.section-title p{
+
+    color:#64748B;
+
+    font-size:18px;
+
+}
+
+.company-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.company-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:16px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.company-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 35px rgba(37,99,235,.15);
+
+}
+
+.company-card img{
+
+    width:70px;
+
+    height:70px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+
+}
+
+.company-card h3{
+
+    color:#0F172A;
+
+    margin-bottom:10px;
+
+}
+
+.company-card p{
+
+    color:#64748B;
+
+}
+
+@media(max-width:992px){
+
+.company-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.company-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
